@@ -1,6 +1,6 @@
 # [Figma link](https://www.figma.com/board/BTPfGn2GG6wH0qQgDHDJno/Flowchard-til-to-do-app?node-id=0-1&t=MG6hzVjiZNp9Uwnw-1)
 
-#ToDo App funktionsbeskrivelse
+# ToDo App funktionsbeskrivelse
 ToDo-appen hjælper brugere med at organisere deres opgaver i overskuelige lister. Den er målrettet brugere i alderen 15–40 år og fokuserer på enkelhed, tilgængelighed og effektivitet.
 
 ## Kernefunktioner
